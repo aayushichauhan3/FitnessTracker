@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply bg-gray-900 text-white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+}
+
+a {
+    @apply text-green-500 hover:text-green-400;
+}
+
+.container {
+    @apply mx-auto px-4;
+}
+
+.card {
+    @apply bg-gray-800 rounded-lg shadow-lg p-4 mb-4;
+}
+
+.loading {
+    @apply flex justify-center items-center h-screen;
+}
+
+.spinner {
+    @apply border-4 border-green-500 border-t-transparent rounded-full animate-spin;
+}
+
+.form-input {
+    @apply bg-gray-700 border border-gray-600 rounded-lg p-2 w-full;
+}
+
+.btn {
+    @apply bg-green-500 text-white rounded-lg py-2 px-4 hover:bg-green-400;
+}
+
+.error-message {
+    @apply text-red-500;
+}

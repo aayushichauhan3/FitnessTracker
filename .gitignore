@@ -1,0 +1,19 @@
+# Local config files with real credentials
+*-local.yaml
+*-local.yml
+
+# Build files
+**/target/
+**/.mvn/
+
+# IDE
+.idea/
+*.iml
+
+# Environment
+*.env
+.env
+
+.metadata/
+node_modules/
+frontend/node_modules/

@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: AISERVICE
+  config:
+    import: configserver:http://localhost:8888
+
